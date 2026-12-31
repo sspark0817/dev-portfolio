@@ -1,8 +1,8 @@
 # 박수성 · 개발 포트폴리오
 
-Java로 주문 입력을 검증하고, JavaScript로 웹 게임의 사용자 입력을 처리했습니다. 현재는 기존 기타 악보 앱을 사용하던 연주자가 텍스트를 직접 붙여넣고 음높이를 조절할 수 있는 Android 앱을 설계하고 있습니다.
+Java로 주문 입력을 검증하고, JavaScript로 웹 게임의 사용자 입력을 처리했습니다. 현재는 사용자가 편한 악보 글자 크기와 테마를 기억하는 Android 앱 MyGuitar를 개발하고 있습니다.
 
-[GitHub](https://github.com/sspark0817)　·　[Java 협업](cases/kiosk/)　·　[웹 게임](cases/clicker/)　·　[Android 설계](cases/myguitar/)
+[GitHub](https://github.com/sspark0817)　·　[Java 협업](cases/kiosk/)　·　[웹 게임](cases/clicker/)　·　[Android 개발](cases/myguitar/)
 
 ## 프로젝트
 
@@ -10,7 +10,7 @@ Java로 주문 입력을 검증하고, JavaScript로 웹 게임의 사용자 입
 |---|---|---|
 | [Mini Kiosk](cases/kiosk/) · 팀 | 유효한 메뉴 번호를 어떻게 알려줄까? | Java 주문 모듈 구현과 유지보수. [범위 검사](https://github.com/esae-dev/oss-team-project/pull/19/files)부터 [오류 안내 개선](https://github.com/esae-dev/oss-team-project/pull/41/files)까지 본인 계정 PR 9건 병합 |
 | [Kingdom Clicker](cases/clicker/) · 개인 | 전투 영역을 누를 때 공격과 메뉴 조작을 어떻게 구분할까? | JavaScript 전투 카드 이벤트 처리. [변경 이력](https://github.com/sspark0817/kingdom-clicker/commit/a4221e18bf0fe10bba584d5c8c42c1980d202060)과 [입력 경로 검사](cases/clicker/check-input.cjs) |
-| [MyGuitar](cases/myguitar/) · 기획 중 | 가져온 악보에서 가사와 코드가 어긋나면 어떻게 알아챌까? | 사용자 요구 정리, 붙여넣기 우선순위와 저장 전 검토 흐름 결정. Android 구현 전 |
+| [MyGuitar](cases/myguitar/) · 개발 중 | 화면 회전과 재실행 뒤에 어떤 상태를 유지할까? | Kotlin·Compose로 첫 안내와 악보 보관함 구현. DataStore·Room 재개방과 화면 전환 등 자동 테스트 4건 통과 |
 
 ## 먼저 볼 사례 · 입력 오류를 고칠 수 있는 안내
 
@@ -22,4 +22,4 @@ Java로 주문 입력을 검증하고, JavaScript로 웹 게임의 사용자 입
 
 키오스크 검사 8건과 웹 게임 이벤트 분기 3건은 포트폴리오를 정리하며 추가한 재현 검사입니다. 프로젝트별 문서에 확인한 코드 버전, 실행 방법과 아직 검증하지 않은 부분을 적었습니다. 사용자 성과와 테스트 통과 건수를 구분했습니다.
 
-AI를 활용해 기존 PR과 코드를 정리하고 재현 검사, MyGuitar 시안과 문서 초안을 작성했습니다. 과거 프로젝트의 작업 근거는 당시 커밋과 PR로 연결했습니다.
+AI를 활용해 기존 PR과 코드를 정리하고 재현 검사, MyGuitar 시안, 앱 초기 구현과 테스트·문서를 작성했습니다. 과거 프로젝트의 작업 근거는 당시 커밋과 PR로 연결했습니다.
