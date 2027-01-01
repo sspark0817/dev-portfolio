@@ -10,7 +10,7 @@ Java로 주문 입력을 검증하고, JavaScript로 웹 게임의 사용자 입
 |---|---|---|
 | [Mini Kiosk](cases/kiosk/) · 팀 | 유효한 메뉴 번호를 어떻게 알려줄까? | Java 주문 모듈 구현과 유지보수. [범위 검사](https://github.com/esae-dev/oss-team-project/pull/19/files)부터 [오류 안내 개선](https://github.com/esae-dev/oss-team-project/pull/41/files)까지 본인 계정 PR 9건 병합 |
 | [Kingdom Clicker](cases/clicker/) · 개인 | 전투 영역을 누를 때 공격과 메뉴 조작을 어떻게 구분할까? | JavaScript 전투 카드 이벤트 처리. [변경 이력](https://github.com/sspark0817/kingdom-clicker/commit/a4221e18bf0fe10bba584d5c8c42c1980d202060)과 [입력 경로 검사](cases/clicker/check-input.cjs) |
-| [MyGuitar](cases/myguitar/) · 개발 중 | 5천 곡을 초성으로 찾을 때 반복되는 연산을 어떻게 줄일까? | 한글 정규화 결과 재사용, 7개 검색 중앙값 10.66 → 1.62 ms, 폰·태블릿 화면 검사 |
+| [MyGuitar](cases/myguitar/) · 기기 검증 대기 | 회전 후 이전 화면을 붙잡는 객체는 무엇일까? | 대화상자 대조 실험과 힙 참조 추적, 자료 보존 검사, 자동 테스트 83건 통과 |
 
 ## 먼저 볼 사례 · 입력 오류를 고칠 수 있는 안내
 
